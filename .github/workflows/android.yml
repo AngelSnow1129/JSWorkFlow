@@ -2,10 +2,11 @@ name: Android CI
 
 on:
   push:
-    branches: [ "master" ]
+    branches: [ "main", "master" ,"dev" ] 
   pull_request:
-    branches: [ "master" ]
-
+    branches: [ "main", "master" ,"dev" ] 
+  workflow_dispatch:
+    
 jobs:
   build:
     runs-on: ubuntu-latest
