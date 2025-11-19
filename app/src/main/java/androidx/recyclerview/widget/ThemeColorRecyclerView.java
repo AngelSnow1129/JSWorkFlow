@@ -7,9 +7,9 @@ import android.widget.EdgeEffect;
 import androidx.annotation.Nullable;
 import androidx.core.widget.EdgeEffectCompat;
 
-import org.autojs.autojs.theme.ThemeColor;
-import org.autojs.autojs.theme.ThemeColorManager;
-import org.autojs.autojs.theme.ThemeColorMutable;
+import com.tencent.aipinyin.theme.ThemeColor;
+import com.tencent.aipinyin.theme.ThemeColorManager;
+import com.tencent.aipinyin.theme.ThemeColorMutable;
 
 import java.lang.reflect.Field;
 

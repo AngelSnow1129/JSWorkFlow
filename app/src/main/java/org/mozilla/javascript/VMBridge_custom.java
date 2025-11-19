@@ -1,7 +1,7 @@
 package org.mozilla.javascript;
 
 import android.util.Log;
-import org.autojs.autojs.rhino.AutoJsContext;
+import com.tencent.aipinyin.rhino.AutoJsContext;
 import org.mozilla.javascript.jdk18.VMBridge_jdk18;
 
 import java.lang.reflect.Constructor;
@@ -9,7 +9,7 @@ import java.lang.reflect.InvocationHandler;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 
-import static org.autojs.autojs.util.RhinoUtils.isUiThread;
+import static com.tencent.aipinyin.util.RhinoUtils.isUiThread;
 
 @SuppressWarnings("unused")
 public class VMBridge_custom extends VMBridge_jdk18 {

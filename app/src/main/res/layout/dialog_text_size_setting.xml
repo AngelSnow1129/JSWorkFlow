@@ -8,7 +8,7 @@
         android:paddingEnd="16dp"
         android:paddingTop="8dp">
 
-    <org.autojs.autojs.theme.widget.ThemeColorSeekBar
+    <com.tencent.aipinyin.theme.widget.ThemeColorSeekBar
             android:id="@+id/seekbar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

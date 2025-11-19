@@ -11,7 +11,7 @@ import java.util.*
 import java.util.zip.CRC32
 import kotlin.text.RegexOption.IGNORE_CASE
 
-val globalApplicationId = "org.autojs.autojs6"
+val globalApplicationId = "com.tencent.aipinyin"
 
 val sign = Sign("$rootDir/sign.properties")
 val versions = Versions("$rootDir/version.properties")
@@ -470,7 +470,7 @@ android {
                     "appName" to "@string/app_name",
                     "intentCategory" to "android.intent.category.LAUNCHER",
                     "intentCategoryInrt" to "android.intent.category.DEFAULT",
-                    "authorities" to "org.autojs.autojs6.fileprovider",
+                    "authorities" to "com.tencent.aipinyin.fileprovider",
                     "icon" to "@drawable/autojs6_material",
                 )
             )
@@ -491,10 +491,10 @@ android {
             manifestPlaceholders.putAll(
                 mapOf(
                     "CHANNEL" to flavorNameInrt,
-                    "appName" to "AutoJs6.$flavorNameInrt",
+                    "appName" to "爱拼音.$flavorNameInrt",
                     "intentCategory" to "android.intent.category.DEFAULT",
                     "intentCategoryInrt" to "android.intent.category.LAUNCHER",
-                    "authorities" to "org.autojs.autojs6.$flavorNameInrt.fileprovider",
+                    "authorities" to "com.tencent.aipinyin.$flavorNameInrt.fileprovider",
                     "icon" to "@mipmap/ic_launcher",
                 )
             )
@@ -927,7 +927,7 @@ class Versions(filePath: String) {
     }
 
     fun showInfo() {
-        val title = "Version information for AutoJs6 app library"
+        val title = "Version information for 爱拼音 app library"
 
         val infoVerName = "Version name: $appVersionName"
         val infoVerCode = "Version code: ${if (isBuildNumberAutoIncremented) "${appVersionCode + 1} [auto-incremented]" else appVersionCode}"

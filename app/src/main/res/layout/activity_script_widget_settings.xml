@@ -13,7 +13,7 @@
         android:fitsSystemWindows="true"
         app:theme="@style/AppTheme.AppBarOverlay">
 
-        <org.autojs.autojs.theme.widget.ThemeColorToolbar
+        <com.tencent.aipinyin.theme.widget.ThemeColorToolbar
             android:id="@+id/toolbar"
             android:theme="@style/ToolBarStyle"
             android:layout_width="match_parent"
@@ -23,7 +23,7 @@
 
     </com.google.android.material.appbar.AppBarLayout>
 
-    <org.autojs.autojs.ui.explorer.ExplorerView
+    <com.tencent.aipinyin.ui.explorer.ExplorerView
         android:id="@+id/script_list"
         android:layout_width="match_parent"
         android:layout_height="match_parent" />

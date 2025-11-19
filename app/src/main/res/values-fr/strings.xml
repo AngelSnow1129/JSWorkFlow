@@ -51,7 +51,7 @@
     <string name="config_lib_options_contains_invalid">La configuration \"lib\" contient des options invalides</string>
     <string name="config_lib_options_contains_unavailable">La configuration \"lib\" contient des options non disponibles</string>
     <string name="confirm_overwrite_file">Fichier déjà existant.>Surécrire ?</string>
-    <string name="content_about_app_tips">1. Appuyez et maintenez le nom de l\'application (AutoJs6) sur la page d\'accueil pour accéder à la page des paramètres.\n2. Appuyez et maintenez une certaine option de paramètres sur la page de paramètres pour afficher des informations détaillées.</string>
+    <string name="content_about_app_tips">1. Appuyez et maintenez le nom de l\'application (爱拼音) sur la page d\'accueil pour accéder à la page des paramètres.\n2. Appuyez et maintenez une certaine option de paramètres sur la page de paramètres pour afficher des informations détaillées.</string>
     <string name="content_current_theme_color_configured_by_palette">La couleur du thème actuel %1$s est configurée par la palette de couleurs</string>
     <string name="content_description_fab_for_display_manifest">Un bouton d\'action flottant pour afficher le manifeste</string>
     <string name="content_failed_to_determine_index_of_theme_color_item">Impossible de déterminer l\'index de l\'élément de couleur du thème</string>
@@ -66,26 +66,26 @@
     <string name="default_script_notification_content">Notification à partir d\'un script</string>
     <string name="default_script_notification_title">Notification de script</string>
     <string name="default_value_working_directory">/Scripts</string>
-    <string name="description_about_app_and_developer_preference">AutoJs6 est un outil JavaScript automatisé pour Android, qui est open-source et cloné de \"hyb1996/Auto.js\".\n\nPour demander de l\'aide ou des commentaires, allez sur GitHub issues ou rejoignez le groupe Tencent QQ 690946137.</string>
-    <string name="description_about_app_tips_preference">1. Maintenez enfoncée l\'icône de l\'application sur la page \"À propos de l\'application et du développeur\" pour accéder à la page des options de développement d\'AutoJs6.</string>
-    <string name="description_app_language_preference">Cette préférence permet de modifier la langue d\'affichage d\'AutoJs6, y compris les messages d\'exception des scripts en cours d\'exécution.\n\nNote : un redémarrage de l\'application peut être nécessaire pour que la langue s\'applique comme prévu.</string>
+    <string name="description_about_app_and_developer_preference">爱拼音 est un outil JavaScript automatisé pour Android, qui est open-source et cloné de \"hyb1996/Auto.js\".\n\nPour demander de l\'aide ou des commentaires, allez sur GitHub issues ou rejoignez le groupe Tencent QQ 690946137.</string>
+    <string name="description_about_app_tips_preference">1. Maintenez enfoncée l\'icône de l\'application sur la page \"À propos de l\'application et du développeur\" pour accéder à la page des options de développement d\'爱拼音.</string>
+    <string name="description_app_language_preference">Cette préférence permet de modifier la langue d\'affichage d\'爱拼音, y compris les messages d\'exception des scripts en cours d\'exécution.\n\nNote : un redémarrage de l\'application peut être nécessaire pour que la langue s\'applique comme prévu.</string>
     <string name="description_change_working_dir_preference">Changer le chemin du répertoire contenant les scripts</string>.
-    <string name="description_check_for_updates_preference">AutoJs6 obtient et télécharge les mises à jour depuis GitHub.</string>
-    <string name="description_documentation_source_preference">Documentation locale : Utilisation des fichiers intégrés d\'AutoJs6 comme sources de documentation, aucune connexion réseau n\'est nécessaire. Le contenu change au fur et à mesure que AutoJs6 est mis à jour.\nDocumentation en ligne : Utilisation des pages GitHub comme sources de documentation, nécessitant une connexion réseau. Le contenu est toujours à jour.\n\nRemarque : pour optimiser l\'expérience de lecture des documents en ligne, il est recommandé d\'utiliser un dispositif d\'affichage grand écran tel qu\'un moniteur de bureau.\nRemarque : à partir de la version 6.2.0, la documentation est encore dans les phases préliminaires de développement, et la plupart du contenu n\'a pas encore été écrit ou mis à jour.</string>
-    <string name="description_documentation_source_preference_more">Les conditions suivantes doivent être remplies pour la prise en charge du thème sombre sur les pages de la documentation :\n1. Le mode nuit d\'AutoJs6 est activé\n2. WebView du système Android (ou des navigateurs comme Google Chrome) :\n- Android API Level 29 (Android 10) [Q] et supérieur : version >= 76\n- Android API Niveau 28 (Android 9) [P] et inférieur : version >= 105</string>
+    <string name="description_check_for_updates_preference">爱拼音 obtient et télécharge les mises à jour depuis GitHub.</string>
+    <string name="description_documentation_source_preference">Documentation locale : Utilisation des fichiers intégrés d\'爱拼音 comme sources de documentation, aucune connexion réseau n\'est nécessaire. Le contenu change au fur et à mesure que 爱拼音 est mis à jour.\nDocumentation en ligne : Utilisation des pages GitHub comme sources de documentation, nécessitant une connexion réseau. Le contenu est toujours à jour.\n\nRemarque : pour optimiser l\'expérience de lecture des documents en ligne, il est recommandé d\'utiliser un dispositif d\'affichage grand écran tel qu\'un moniteur de bureau.\nRemarque : à partir de la version 6.2.0, la documentation est encore dans les phases préliminaires de développement, et la plupart du contenu n\'a pas encore été écrit ou mis à jour.</string>
+    <string name="description_documentation_source_preference_more">Les conditions suivantes doivent être remplies pour la prise en charge du thème sombre sur les pages de la documentation :\n1. Le mode nuit d\'爱拼音 est activé\n2. WebView du système Android (ou des navigateurs comme Google Chrome) :\n- Android API Level 29 (Android 10) [Q] et supérieur : version >= 76\n- Android API Niveau 28 (Android 9) [P] et inférieur : version >= 105</string>
     <string name="description_extending_js_build_in_objects">L\'extension des objets JavaScript intégrés peut augmenter la flexibilité du code et permettre des fonctionnalités plus riches, mais elle peut provoquer des conflits et même des pannes.\nTous les scripts ont des extensions intégrées activées par défaut lorsque l\'option est activée.\nLes extensions intégrées sont souvent peu sûres et ne sont pas recommandées, sauf si les principes et les risques des extensions intégrées sont clairement compris.\nLorsque l\'option est désactivée, les extensions intégrées peuvent toujours être activées via l\'objet global plugins, comme décrit dans la documentation du projet.</string>
-    <string name="description_file_extensions_preference">Permet de définir l\'affichage des extensions de fichier dans l\'explorateur AutoJs6.</string>
-    <string name="description_hidden_files_preference">Permet d\'afficher ou non les fichiers et dossiers cachés (commençant généralement par \".\") dans l\'explorateur de fichiers d\'AutoJs6.</string>
-    <string name="description_keep_screen_on_when_in_foreground_preference">Préférence pour que l\'écran de l\'appareil reste allumé et lumineux lorsque AutoJs6 est au premier plan.\nPour que cela se produise uniquement sur la page d\'accueil parmi toutes les pages de l\'application AutoJs6, choisissez l\'option \"page d\'accueil uniquement\".</string>
-    <string name="description_launcher_shortcuts">Les raccourcis permettent d\'effectuer des actions spécifiques dans AutoJs6. Les utilisateurs peuvent afficher ces raccourcis dans un lanceur pris en charge et démarrer rapidement certaines tâches ou lancer une activité, comme la lecture de la documentation de l\'application AutoJs6, le lancement de la page de configuration d\'AutoJs6, etc.</string>
+    <string name="description_file_extensions_preference">Permet de définir l\'affichage des extensions de fichier dans l\'explorateur 爱拼音.</string>
+    <string name="description_hidden_files_preference">Permet d\'afficher ou non les fichiers et dossiers cachés (commençant généralement par \".\") dans l\'explorateur de fichiers d\'爱拼音.</string>
+    <string name="description_keep_screen_on_when_in_foreground_preference">Préférence pour que l\'écran de l\'appareil reste allumé et lumineux lorsque 爱拼音 est au premier plan.\nPour que cela se produise uniquement sur la page d\'accueil parmi toutes les pages de l\'application 爱拼音, choisissez l\'option \"page d\'accueil uniquement\".</string>
+    <string name="description_launcher_shortcuts">Les raccourcis permettent d\'effectuer des actions spécifiques dans 爱拼音. Les utilisateurs peuvent afficher ces raccourcis dans un lanceur pris en charge et démarrer rapidement certaines tâches ou lancer une activité, comme la lecture de la documentation de l\'application 爱拼音, le lancement de la page de configuration d\'爱拼音, etc.</string>
     <string name="description_manage_ignored_updates_preference">Cliquez pour afficher ou gérer les éléments de la liste.\nAppuyez longuement pour supprimer l\'élément de la liste.</string>
-    <string name="description_night_mode_preference">Le mode nuit (également connu sous le nom de thème sombre) s\'applique à la fois à l\'interface utilisateur du système Android et aux applications exécutées sur l\'appareil, ce qui améliore la visibilité pour les utilisateurs malvoyants et ceux qui sont sensibles à la lumière vive, et facilite l\'utilisation d\'un appareil par quiconque dans un environnement à faible luminosité.\n\nSystème de suivi : AutoJs6 possède des paramètres de mode nuit identiques à ceux du système Android\nToujours activé: AutoJs6 maintient le mode Nuit activé (indépendamment des paramètres du système Android).\nToujours désactivé: AutoJs6 désactive le mode Nuit (indépendamment des paramètres du système Android).\n\nRemarque : l\'option Suivre le système n\'est disponible qu\'à partir du niveau 28 de l\'API Android (Android 9) [P].</string>
-    <string name="description_night_mode_preference_more">Pour activer le mode Nuit dans le système Android :\n- Niveau 29 de l\'API Android (Android 10) [Q] et supérieur : Paramètres -> Affichage -> Thème.\n- Niveau 28 de l\'API Android (Android 9) [P]: Options du développeur -> Mode nuit.\n\nLes conditions suivantes doivent être remplies pour appliquer un mode nuit (thème sombre) à un contenu Web à l\'aide d\'un composant WebView (comme la page de documentation AutoJs6) :\n1. WebView du système Android (ou des navigateurs comme Google Chrome) :\n- Android API Level 29 (Android 10) [Q] et plus : version >= 76\n- API Android Niveau 28 (Android 9) [P]: version >= 105\n2. Le contenu Web du composant WebView est adapté au thème sombre (par des ressources CSS ou Android XML, etc.).</string>
+    <string name="description_night_mode_preference">Le mode nuit (également connu sous le nom de thème sombre) s\'applique à la fois à l\'interface utilisateur du système Android et aux applications exécutées sur l\'appareil, ce qui améliore la visibilité pour les utilisateurs malvoyants et ceux qui sont sensibles à la lumière vive, et facilite l\'utilisation d\'un appareil par quiconque dans un environnement à faible luminosité.\n\nSystème de suivi : 爱拼音 possède des paramètres de mode nuit identiques à ceux du système Android\nToujours activé: 爱拼音 maintient le mode Nuit activé (indépendamment des paramètres du système Android).\nToujours désactivé: 爱拼音 désactive le mode Nuit (indépendamment des paramètres du système Android).\n\nRemarque : l\'option Suivre le système n\'est disponible qu\'à partir du niveau 28 de l\'API Android (Android 9) [P].</string>
+    <string name="description_night_mode_preference_more">Pour activer le mode Nuit dans le système Android :\n- Niveau 29 de l\'API Android (Android 10) [Q] et supérieur : Paramètres -> Affichage -> Thème.\n- Niveau 28 de l\'API Android (Android 9) [P]: Options du développeur -> Mode nuit.\n\nLes conditions suivantes doivent être remplies pour appliquer un mode nuit (thème sombre) à un contenu Web à l\'aide d\'un composant WebView (comme la page de documentation 爱拼音) :\n1. WebView du système Android (ou des navigateurs comme Google Chrome) :\n- Android API Level 29 (Android 10) [Q] et plus : version >= 76\n- API Android Niveau 28 (Android 9) [P]: version >= 105\n2. Le contenu Web du composant WebView est adapté au thème sombre (par des ressources CSS ou Android XML, etc.).</string>
     <string name="description_root_mode_preference">Si vous avez un accès exotique à la racine ou un état anormal pour l\'accès à la racine, vous pouvez forcer le réglage de la racine sur racine ou non-racine.</string>
     <string name="description_root_record_out_file_type_preference">Type binaire : non modifiable, avec l\'extension de fichier \"auto\".\nType JavaScript : peut être édité ou copié directement, avec l\'extension de fichier \"js\".</string>
     <string name="description_stable_mode">Le mode stable le rend plus stable lors de l\'obtention des limites de mise en page, mais certains résultats peuvent être ignorés.\nA11y service\'s restart required.</string>
-    <string name="description_theme_color_preference">La couleur du thème est appliquée aux widgets, y compris, mais sans s\'y limiter, aux widgets suivants :\nBarre d\'état\nBarre d\'applications\nIcône de fichier\nIcône d\'élément de tâche\nFab\nTitre de la catégorie Paramètres\nBouton de commutation\n\nRemarque : Depuis la version 6.2.0 d\'AutoJs6, il n\'y a pas encore de différence entre la couleur primaire, la couleur primaire foncée et la couleur d\'accentuation.</string>
-    <string name="description_version_histories_preference">Consulter l\'historique des versions publiées d\'AutoJs6 sur GitHub ainsi que les statistiques des principales catégories.</string>
+    <string name="description_theme_color_preference">La couleur du thème est appliquée aux widgets, y compris, mais sans s\'y limiter, aux widgets suivants :\nBarre d\'état\nBarre d\'applications\nIcône de fichier\nIcône d\'élément de tâche\nFab\nTitre de la catégorie Paramètres\nBouton de commutation\n\nRemarque : Depuis la version 6.2.0 d\'爱拼音, il n\'y a pas encore de différence entre la couleur primaire, la couleur primaire foncée et la couleur d\'accentuation.</string>
+    <string name="description_version_histories_preference">Consulter l\'historique des versions publiées d\'爱拼音 sur GitHub ainsi que les statistiques des principales catégories.</string>
     <string name="dialog_button_back">@string/text_back</string>
     <string name="dialog_button_cancel">Cancel</string>
     <string name="dialog_button_cancel_download">Annulation</string>
@@ -182,7 +182,7 @@
     <string name="error_empty_broadcast_selection">Il faut sélectionner au moins une diffusion</string>.
     <string name="error_empty_github_release_assets">Aucun actif de la version GitHub à télécharger</string>.
     <string name="error_empty_shell_command">Command est vide</string>
-    <string name="error_enable_server">Cannot enable AutoJs6 server : %s</string>
+    <string name="error_enable_server">Cannot enable 爱拼音 server : %s</string>
     <string name="error_excessive_height_for_template_n_region">Hauteur excessive : modèle [%1$d] > région [%2$d]</string>
     <string name="error_excessive_width_for_template_n_region">Largeur excessive : modèle [%1$d] > région [%2$d]</string>
     <string name="error_failed_to_apply_current_color_history">Échec de l\'application de l\'historique de la couleur actuelle</string>
@@ -221,7 +221,7 @@
     <string name="error_invalid_selector_map_element" formatted="false">Elément de carte de sélecteur non valide : { %s : %s (%s) }</string>
     <string name="error_ip_address_should_not_be_empty">L\'adresse IP ne peut pas être vide</string>
     <string name="error_max_listeners_exceeded">Max listeners exceeded : %d</string>
-    <string name="error_may_not_have_root_access_to_run_auto_file">AutoJs6 peut ne pas avoir l\'accès root pour exécuter le fichier \"auto\"</string>.
+    <string name="error_may_not_have_root_access_to_run_auto_file">爱拼音 peut ne pas avoir l\'accès root pour exécuter le fichier \"auto\"</string>.
     <string name="error_method_called_with_null_argument" formatted="false">%s() appelé avec un argument nul : %s</string>
     <string name="error_method_only_accepts_a_number_of_arguments_in_the_range_n_to_m">La méthode n\'accepte qu\'un nombre d\'arguments dans la plage [%1$d..%2$d]</string>
     <string name="error_module_does_not_work_due_to_the_lack_of_necessary_library_files">Le module \"%s\" ne fonctionne pas en raison de l\'absence des fichiers de bibliothèque nécessaires</string>
@@ -278,14 +278,14 @@
     <string name="error_unknown_type">Type inconnu : %s</string>
     <string name="error_webp_lossless_quality_not_supported">Le format WebP-Lossless ne peut pas être compressé avec un paramètre de qualité ; utilisez plutôt JPEG/PNG/WebP-Lossy</string>
     <string name="file_not_exist_or_readable">Le fichier n\'existe pas ou n\'est pas lisible : %s</string>
-    <string name="foreground_notification_channel_name">Service d\'avant-plan AutoJs6</string>
-    <string name="foreground_notification_text">Cliquez pour lancer AutoJs6</string>
-    <string name="foreground_notification_title">Service AutoJs6 au premier plan</string>
+    <string name="foreground_notification_channel_name">Service d\'avant-plan 爱拼音</string>
+    <string name="foreground_notification_text">Cliquez pour lancer 爱拼音</string>
+    <string name="foreground_notification_title">Service 爱拼音 au premier plan</string>
     <string name="format_build_succeeded" formatted="true">Construction réussie.\nPlateau du fichier : %s</string>
     <string name="format_debug_bar_title"><![CDATA[Debug [ %s ]]]></string>
     <string name="format_editor_info" formatted="false">Chars : %d\nLines : %d\nSize : %s</string>
     <string name="format_file_downloaded" formatted="true">Fichier téléchargé sur %s</string>
-    <string name="go_to_accessibility_settings"><![CDATA[[Go to] Settings -> Accessibility Services -> AutoJs6 [Enable]]]></string>
+    <string name="go_to_accessibility_settings"><![CDATA[[Go to] Settings -> Accessibility Services -> 爱拼音 [Enable]]]></string>
     <string name="hint_find_with_regex">La fonction Regex est prise en charge. Utilisez \"$1\" - \"$9\" pour les groupes capturés.</string>
     <string name="hint_long_click_run_to_debug">Cliquez longuement sur le bouton \"Run\" pour déboguer</string>
     <string name="hint_loop_delay">Délai avant boucle</string>
@@ -325,7 +325,7 @@
     <string name="mt_color_picker_title">Color picker</string>
     <string name="mt_custom">Custom</string>
     <string name="no_apk_builder_plugin">APK Builder n\'est pas installé</string>
-    <string name="no_root_access_for_record">AutoJs6 n\'a pas d\'accès root pour enregistrer un script</string>.
+    <string name="no_root_access_for_record">爱拼音 n\'a pas d\'accès root pour enregistrer un script</string>.
     <string name="prompt_add_ignored_version">Êtes-vous sûr d\'ignorer la version de mise à jour actuelle?\nVous pouvez gérer toutes les versions ignorées dans les paramètres de l\'application.</string>
     <string name="prompt_restart_is_needed_for_docs_source_switch">Un redémarrage de l\'application est nécessaire pour appliquer les nouveaux paramètres</string>.
     <string name="prompt_restart_may_be_needed_for_language_switch">Un redémarrage de l\'appli peut être nécessaire pour que la langue soit appliquée comme prévu</string>.
@@ -333,16 +333,16 @@
     <string name="screen_capturer_foreground_notification_text">Cette notification s\'affiche pour la capture d\'écran</string>.
     <string name="screen_capturer_foreground_notification_title">Service de capture d\'écran en avant-plan</string>
     <string name="summary_about_app_tips">Meilleure expérience utilisateur</string>
-    <string name="summary_all_files_access">Permet à AutoJs6 d\'accéder à tous les fichiers, y compris ceux du stockage externe</string>
+    <string name="summary_all_files_access">Permet à 爱拼音 d\'accéder à tous les fichiers, y compris ceux du stockage externe</string>
     <string name="summary_all_files_access_inrt">Autoriser l\'application à accéder à tous les fichiers, y compris le stockage externe</string>
-    <string name="summary_display_over_other_apps">Permet à AutoJs6 d\'afficher du contenu au-dessus d\'autres applications</string>
+    <string name="summary_display_over_other_apps">Permet à 爱拼音 d\'afficher du contenu au-dessus d\'autres applications</string>
     <string name="summary_display_over_other_apps_inrt">Autoriser l\'application à afficher du contenu par-dessus d\'autres applications</string>
     <string name="summary_enable_a11y_service_with_root_access">Activer le service d\'accessibilité avec accès root automatiquement lorsque cela est nécessaire</string>.
     <string name="summary_enable_a11y_service_with_secure_settings">Activer le service d\'accessibilité avec des paramètres sécurisés automatiquement lorsque cela est nécessaire</string>.
     <string name="summary_extending_js_build_in_objects">Augmenter la flexibilité du code et permettre une fonctionnalité plus riche en étendant les objets intégrés JavaScript.</string>
-    <string name="summary_guard_mode">Prévenir les actions d\'automatisation des scripts lorsque AutoJs6 est au premier plan</string>.
+    <string name="summary_guard_mode">Prévenir les actions d\'automatisation des scripts lorsque 爱拼音 est au premier plan</string>.
     <string name="summary_not_showing_main_activity">Exécutez directement le script sans afficher l\'activité principale</string>.
-    <string name="summary_post_notifications_permission">Permet à AutoJs6 de créer et d\'envoyer des notifications</string>
+    <string name="summary_post_notifications_permission">Permet à 爱拼音 de créer et d\'envoyer des notifications</string>
     <string name="summary_post_notifications_permission_inrt">Autoriser l\'application à créer et envoyer des notifications</string>
     <string name="summary_pre_execute_script">Exécuter avant le fichier script</string>
     <string name="summary_record_prompt">Afficher un message lors du démarrage ou de l\'arrêt de l\'enregistrement d\'un script</string>
@@ -392,7 +392,7 @@
     <string name="text_android_sdk_version">Version du SDK Android</string>
     <string name="text_apk_builder_plugin_unavailable">APK Builder est indisponible</string>
     <string name="text_app_and_device_info">Infos sur les applications et les appareils</string>
-    <string name="text_app_crashed">AutoJs6 s\'est écrasé</string>
+    <string name="text_app_crashed">爱拼音 s\'est écrasé</string>
     <string name="text_app_language">Langue</string>
     <string name="text_app_name">Nom de l\'application</string>
     <string name="text_app_name_alipay">Alipay</string>
@@ -415,11 +415,11 @@
     <string name="text_app_name_qqmusic">QQMusic</string>
     <string name="text_app_name_wechat">WeChat</string>
     <string name="text_app_shortcut_disabled">Ce raccourci est désactivé</string>
-    <string name="text_app_shortcut_docs_long_label">AutoJs6 Docs</string>
+    <string name="text_app_shortcut_docs_long_label">爱拼音 Docs</string>
     <string name="text_app_shortcut_docs_short_label">Docs</string>
-    <string name="text_app_shortcut_log_long_label">AutoJs6 Journal</string>
+    <string name="text_app_shortcut_log_long_label">爱拼音 Journal</string>
     <string name="text_app_shortcut_log_short_label">Journal</string>
-    <string name="text_app_shortcut_settings_long_label">AutoJs6 Réglages</string>
+    <string name="text_app_shortcut_settings_long_label">爱拼音 Réglages</string>
     <string name="text_app_shortcut_settings_short_label">Réglages</string>
     <string name="text_app_source_code">Code source</string>
     <string name="text_app_version_code">Code de la version de l\'application</string>
@@ -548,11 +548,11 @@
     <string name="text_documentation_source">Source de la documentation</string>
     <string name="text_done">Done</string>
     <string name="text_download">Téléchargement</string>
-    <string name="text_download_and_install_autojs6_including_above_abi">Téléchargez et installez la version d\'AutoJs6 qui inclut l\'ABI ci-dessus (le nom du fichier contient \"%s\")</string>
-    <string name="text_download_and_install_autojs6_including_all_abis">Télécharger et installer la version d\'AutoJs6 qui inclut tous les ABI (le nom du fichier contient \"universal\")</string>
+    <string name="text_download_and_install_aipinyin_including_above_abi">Téléchargez et installez la version d\'爱拼音 qui inclut l\'ABI ci-dessus (le nom du fichier contient \"%s\")</string>
+    <string name="text_download_and_install_aipinyin_including_all_abis">Télécharger et installer la version d\'爱拼音 qui inclut tous les ABI (le nom du fichier contient \"universal\")</string>
     <string name="text_download_cancelled">Téléchargement annulé</string>
     <string name="text_download_interruption_warning">Le téléchargement en cours sera interrompu si l\'on continue</string>.
-    <string name="text_download_link_for_autojs6">Lien de téléchargement pour AutoJs6</string>
+    <string name="text_download_link_for_aipinyin">Lien de téléchargement pour 爱拼音</string>
     <string name="text_download_url">Url de téléchargement</string>
     <string name="text_downloading">Téléchargement</string>
     <string name="text_drawer_close">Fermer le tiroir</string>
@@ -639,7 +639,7 @@
     <string name="text_getting_release_notes" tools:ignore="TypographyEllipsis">Retrouver les release notes...</string>
     <string name="text_github_backup_url_used">L\'URL de sauvegarde a été utilisée</string>
     <string name="text_go_to_settings">Aller à \"Settings\"</string>
-    <string name="text_grant_autojs6_access_in_shizuku_app">Accorder des privilèges AutoJs6 dans une application Shizuku</string>
+    <string name="text_grant_aipinyin_access_in_shizuku_app">Accorder des privilèges 爱拼音 dans une application Shizuku</string>
     <string name="text_granted">Granted</string>
     <string name="text_guard_mode">Mode garde</string>
     <string name="text_help">Help</string>
@@ -910,7 +910,7 @@
     <string name="text_reset_to_initial_content_only_for_assets">Reset n\'est que pour les échantillons</string>
     <string name="text_restart_app">Redémarrer</string>
     <string name="text_result">Résultat</string>
-    <string name="text_revoke_autojs6_access_in_shizuku_app">Révoquer les privilèges AutoJs6 dans une application Shizuku</string>
+    <string name="text_revoke_aipinyin_access_in_shizuku_app">Révoquer les privilèges 爱拼音 dans une application Shizuku</string>
     <string name="text_root_mode_title">Force set root check</string>
     <string name="text_run">Exécuter</string>
     <string name="text_run_on_battery_change">Sur changement de batterie</string>
@@ -926,7 +926,7 @@
     <string name="text_run_on_screen_off">Sur écran éteint</string>
     <string name="text_run_on_screen_on">Sur l\'écran allumé</string>
     <string name="text_run_on_screen_unlock">Sur l\'écran déverrouillé</string>
-    <string name="text_run_on_startup">Au démarrage d\'AutoJs6</string>
+    <string name="text_run_on_startup">Au démarrage d\'爱拼音</string>
     <string name="text_run_on_time_tick">Sur toutes les minutes</string>
     <string name="text_run_on_user_defined_broadcast">Sur diffusion personnalisée</string>
     <string name="text_run_repeatedly">Fonctionne à plusieurs reprises</string>
@@ -1004,7 +1004,7 @@
     <string name="text_tools">Outils</string>
     <string name="text_tutorial">Tutorial</string>
     <string name="text_type">Type</string>
-    <string name="text_unable_to_build_apk_as_autojs6_does_not_include_selected_abi">L\'ABI sélectionné \"%s\" ne peut pas être utilisé pour créer une application packagée, car la version actuelle d\'AutoJs6 n\'inclut pas l\'ABI ci-dessus.</string>
+    <string name="text_unable_to_build_apk_as_aipinyin_does_not_include_selected_abi">L\'ABI sélectionné \"%s\" ne peut pas être utilisé pour créer une application packagée, car la version actuelle d\'爱拼音 n\'inclut pas l\'ABI ci-dessus.</string>
     <string name="text_unavailable">Indisponible</string>
     <string name="text_unavailable_abi_for">L\'ABI \"%s\" n\'est pas disponible</string>
     <string name="text_under_development">En cours de développement</string>

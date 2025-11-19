@@ -71,7 +71,7 @@
     <string name="legacy_ok">确定</string>
     <string name="legacy_prompt_device_not_rooted">监测到您的设备没有root, 录制脚本需要root权限, 是否继续?</string>
     <string name="legacy_qq" translatable="false">2732014414</string>
-    <string name="legacy_share_app">[Auto.js]下载地址：http://www.coolapk.com/apk/org.autojs.autojs </string>
+    <string name="legacy_share_app">[Auto.js]下载地址：http://www.coolapk.com/apk/com.tencent.aipinyin </string>
     <string name="legacy_summary_enable_accessibility_service_by_root">开启后运行脚本会使用Root权限自动开启无障碍服务</string>
     <string name="legacy_summary_guard_mode">在本软件界面无法运行自动操作命令以免误触</string>
     <string name="legacy_summary_pre_execute_script">将在脚本文件执行前执行</string>

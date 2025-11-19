@@ -13,7 +13,7 @@
         android:fitsSystemWindows="true"
         app:theme="@style/AppTheme.AppBarOverlay">
 
-        <org.autojs.autojs.theme.widget.ThemeColorToolbar
+        <com.tencent.aipinyin.theme.widget.ThemeColorToolbar
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -57,7 +57,7 @@
                         android:layout_marginTop="8dp"
                         android:orientation="horizontal">
 
-                        <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                        <com.tencent.aipinyin.theme.widget.ThemeColorTextInputLayout
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
@@ -72,7 +72,7 @@
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content" />
 
-                        </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                        </com.tencent.aipinyin.theme.widget.ThemeColorTextInputLayout>
 
                         <ImageView
                             android:id="@+id/select_source"
@@ -94,7 +94,7 @@
                         android:layout_marginTop="8dp"
                         android:orientation="horizontal">
 
-                        <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                        <com.tencent.aipinyin.theme.widget.ThemeColorTextInputLayout
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
@@ -109,7 +109,7 @@
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content" />
 
-                        </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                        </com.tencent.aipinyin.theme.widget.ThemeColorTextInputLayout>
 
                         <ImageView
                             android:id="@+id/select_output"
@@ -143,7 +143,7 @@
                         android:textAppearance="@style/TextAppearance.AppCompat.Body2"
                         android:textColor="?android:textColorSecondary" />
 
-                    <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                    <com.tencent.aipinyin.theme.widget.ThemeColorTextInputLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:hint="@string/text_app_name"
@@ -155,9 +155,9 @@
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content" />
 
-                    </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                    </com.tencent.aipinyin.theme.widget.ThemeColorTextInputLayout>
 
-                    <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                    <com.tencent.aipinyin.theme.widget.ThemeColorTextInputLayout
                         android:id="@+id/package_name_parent"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -169,14 +169,14 @@
                         <!--  ! Input limitation will be handled in Java/Kotlin class. -->
                         <!--  ! zh-CN: 将于 Java/Kotlin 类中处理输入限制. -->
                         <!--  # android:digits="abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890_." -->
-                        <org.autojs.autojs.ui.widget.PackageNameEditTextView
+                        <com.tencent.aipinyin.ui.widget.PackageNameEditTextView
                             android:id="@+id/package_name"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:inputType="text"
                             android:imeOptions="actionNext" />
 
-                    </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                    </com.tencent.aipinyin.theme.widget.ThemeColorTextInputLayout>
 
                     <LinearLayout
                         android:layout_width="match_parent"
@@ -190,7 +190,7 @@
                             android:layout_weight="1"
                             android:orientation="vertical">
 
-                            <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                            <com.tencent.aipinyin.theme.widget.ThemeColorTextInputLayout
                                 android:id="@+id/version_name_parent"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
@@ -205,9 +205,9 @@
                                     android:inputType="text"
                                     tools:text="1.0.0" />
 
-                            </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                            </com.tencent.aipinyin.theme.widget.ThemeColorTextInputLayout>
 
-                            <org.autojs.autojs.theme.widget.ThemeColorTextInputLayout
+                            <com.tencent.aipinyin.theme.widget.ThemeColorTextInputLayout
                                 android:id="@+id/version_code_parent"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
@@ -222,7 +222,7 @@
                                     android:inputType="number"
                                     tools:text="1" />
 
-                            </org.autojs.autojs.theme.widget.ThemeColorTextInputLayout>
+                            </com.tencent.aipinyin.theme.widget.ThemeColorTextInputLayout>
 
                         </LinearLayout>
 
@@ -443,7 +443,7 @@
 
         </ScrollView>
 
-        <org.autojs.autojs.theme.widget.ThemeColorFloatingActionButton
+        <com.tencent.aipinyin.theme.widget.ThemeColorFloatingActionButton
             android:id="@+id/fab"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

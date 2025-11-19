@@ -25,7 +25,7 @@ import java.util.*;
 
 import static pxb.android.axml.AxmlParser.*;
 
-import org.autojs.autojs.core.pref.Language;
+import com.tencent.aipinyin.core.pref.Language;
 
 /**
  * a class to write android axml

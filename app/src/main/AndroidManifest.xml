@@ -184,7 +184,7 @@
     <!-- https://stackoverflow.com/questions/27396892/what-are-advantages-of-setting-largeheap-to-true -->
     <!-- However, "largeHeap" may be helpful for prevent LeakCanary from OOM when analyzing detected memory leaks. -->
     <application
-        android:name="org.autojs.autojs.App"
+        android:name="com.tencent.aipinyin.App"
         android:allowBackup="false"
         android:hardwareAccelerated="true"
         android:icon="${icon}"
@@ -207,9 +207,9 @@
             android:value="${CHANNEL}" />
 
         <activity
-            android:name="org.autojs.autojs.ui.splash.SplashActivity"
+            android:name="com.tencent.aipinyin.ui.splash.SplashActivity"
             android:exported="true"
-            android:icon="@drawable/autojs6_material"
+            android:icon="@drawable/aipinyin_material"
             android:label="@string/app_name"
             android:theme="@style/AppTheme.Splash"
             tools:ignore="RedundantLabel">
@@ -227,27 +227,27 @@
         </activity>
 
         <activity
-            android:name="org.autojs.autojs.ui.main.MainActivity"
+            android:name="com.tencent.aipinyin.ui.main.MainActivity"
             android:exported="true"
             android:launchMode="singleTask"
             android:theme="@style/AppTheme.FullScreen" />
 
         <activity
-            android:name="org.autojs.autojs.ui.main.scripts.DisplayManifestActivity"
+            android:name="com.tencent.aipinyin.ui.main.scripts.DisplayManifestActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.main.scripts.DisplayMediaInfoActivity"
+            android:name="com.tencent.aipinyin.ui.main.scripts.DisplayMediaInfoActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.settings.DisplayVersionHistoriesActivity"
+            android:name="com.tencent.aipinyin.ui.settings.DisplayVersionHistoriesActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.external.shortcut.ShortcutActivity"
+            android:name="com.tencent.aipinyin.external.shortcut.ShortcutActivity"
             android:exported="true"
-            android:taskAffinity="org.autojs.autojs.external.shortcut.ShortcutActivity"
+            android:taskAffinity="com.tencent.aipinyin.external.shortcut.ShortcutActivity"
             android:theme="@android:style/Theme.NoDisplay">
             <intent-filter>
 
@@ -269,77 +269,77 @@
         </provider>
 
         <activity
-            android:name="org.autojs.autojs.ui.edit.EditActivity"
+            android:name="com.tencent.aipinyin.ui.edit.EditActivity"
             android:configChanges="orientation|keyboardHidden|screenSize|locale"
             android:launchMode="standard"
             android:multiprocess="true"
-            android:taskAffinity="org.autojs.autojs.edit"
+            android:taskAffinity="com.tencent.aipinyin.edit"
             android:theme="@style/EditorTheme" />
 
         <activity
-            android:name="org.autojs.autojs.ui.settings.AboutActivity"
+            android:name="com.tencent.aipinyin.ui.settings.AboutActivity"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.settings.PreferencesActivity"
+            android:name="com.tencent.aipinyin.ui.settings.PreferencesActivity"
             android:exported="true"
             android:label="@string/text_app_shortcut_settings_long_label"
             android:theme="@style/AppTheme.Settings" />
 
         <activity
-            android:name="org.autojs.autojs.ui.settings.DeveloperOptionsActivity"
+            android:name="com.tencent.aipinyin.ui.settings.DeveloperOptionsActivity"
             android:theme="@style/AppTheme.Settings" />
 
-        <!-- <activity android:name="org.autojs.autojs.ui.error.ErrorReportActivity" android:process=":crash_report"/> -->
-        <activity android:name="org.autojs.autojs.ui.error.ErrorReportActivity" />
+        <!-- <activity android:name="com.tencent.aipinyin.ui.error.ErrorReportActivity" android:process=":crash_report"/> -->
+        <activity android:name="com.tencent.aipinyin.ui.error.ErrorReportActivity" />
 
         <activity
-            android:name="org.autojs.autojs.external.tasker.TaskerScriptEditActivity"
+            android:name="com.tencent.aipinyin.external.tasker.TaskerScriptEditActivity"
             android:configChanges="orientation|keyboardHidden|screenSize|locale" />
 
         <activity
-            android:name="org.autojs.autojs.ui.project.BuildActivity"
+            android:name="com.tencent.aipinyin.ui.project.BuildActivity"
             android:configChanges="orientation|keyboardHidden|screenSize|locale" />
 
         <activity
-            android:name="org.autojs.autojs.ui.error.ErrorDialogActivity"
+            android:name="com.tencent.aipinyin.ui.error.ErrorDialogActivity"
             android:theme="@style/AppTheme.Transparent"
             android:exported="false" />
 
-        <activity android:name="org.autojs.autojs.ui.project.ProjectConfigActivity" />
+        <activity android:name="com.tencent.aipinyin.ui.project.ProjectConfigActivity" />
 
-        <activity android:name="org.autojs.autojs.ui.keystore.ManageKeyStoreActivity" />
+        <activity android:name="com.tencent.aipinyin.ui.keystore.ManageKeyStoreActivity" />
 
         <activity
-            android:name="org.autojs.autojs.ui.log.LogActivity"
+            android:name="com.tencent.aipinyin.ui.log.LogActivity"
             android:exported="true"
             android:label="@string/text_app_shortcut_log_long_label"
-            android:taskAffinity="org.autojs.autojs.ui.log.LogActivity"
+            android:taskAffinity="com.tencent.aipinyin.ui.log.LogActivity"
             android:launchMode="singleTop"
             android:theme="@style/AppTheme.FullScreen" />
 
         <activity
-            android:name="org.autojs.autojs.ui.doc.DocumentationActivity"
+            android:name="com.tencent.aipinyin.ui.doc.DocumentationActivity"
             android:exported="true"
             android:label="@string/text_app_shortcut_docs_long_label"
-            android:taskAffinity="org.autojs.autojs.ui.doc.DocumentationActivity"
+            android:taskAffinity="com.tencent.aipinyin.ui.doc.DocumentationActivity"
             android:launchMode="singleTop"
             android:theme="@style/AppTheme.FullScreen" />
 
         <activity
-            android:name="org.autojs.autojs.theme.app.ColorSearchHelpActivity"
+            android:name="com.tencent.aipinyin.theme.app.ColorSearchHelpActivity"
             android:theme="@style/AppTheme.FullScreen" />
 
-        <activity android:name="org.autojs.autojs.ui.shortcut.AppsIconSelectActivity" />
+        <activity android:name="com.tencent.aipinyin.ui.shortcut.AppsIconSelectActivity" />
 
-        <activity android:name="org.autojs.autojs.ui.timing.TimedTaskSettingActivity" />
+        <activity android:name="com.tencent.aipinyin.ui.timing.TimedTaskSettingActivity" />
 
         <activity
-            android:name="org.autojs.autojs.ui.shortcut.ShortcutCreateActivity"
+            android:name="com.tencent.aipinyin.ui.shortcut.ShortcutCreateActivity"
             android:theme="@style/AppTheme.Transparent" />
 
         <activity
-            android:name="org.autojs.autojs.external.widget.ScriptWidgetSettingsActivity"
+            android:name="com.tencent.aipinyin.external.widget.ScriptWidgetSettingsActivity"
             android:exported="false">
 
             <intent-filter>
@@ -356,18 +356,18 @@
 
         </activity>
 
-        <service android:name="org.autojs.autojs.ui.enhancedfloaty.FloatyService" />
+        <service android:name="com.tencent.aipinyin.ui.enhancedfloaty.FloatyService" />
 
         <service
-            android:name="org.autojs.autojs.external.foreground.MainActivityForegroundService"
+            android:name="com.tencent.aipinyin.external.foreground.MainActivityForegroundService"
             android:foregroundServiceType="specialUse" />
 
-        <service android:name="org.autojs.autojs.external.ScriptExecutionIntentService" />
+        <service android:name="com.tencent.aipinyin.external.ScriptExecutionIntentService" />
 
-        <activity android:name="org.autojs.autojs.external.tasker.TaskPrefEditActivity" />
+        <activity android:name="com.tencent.aipinyin.external.tasker.TaskPrefEditActivity" />
 
         <service
-            android:name="org.autojs.autojs.external.tile.LayoutBoundsTile"
+            android:name="com.tencent.aipinyin.external.tile.LayoutBoundsTile"
             android:exported="true"
             android:icon="@drawable/ic_circular_menu_bounds"
             android:label="@string/text_inspect_layout_bounds"
@@ -384,7 +384,7 @@
         </service>
 
         <service
-            android:name="org.autojs.autojs.external.tile.LayoutHierarchyTile"
+            android:name="com.tencent.aipinyin.external.tile.LayoutHierarchyTile"
             android:exported="true"
             android:icon="@drawable/ic_circular_menu_hierarchy"
             android:label="@string/text_inspect_layout_hierarchy"
@@ -401,11 +401,11 @@
         </service>
 
         <activity-alias
-            android:name="org.autojs.autojs.external.tasker.PluginActivity"
+            android:name="com.tencent.aipinyin.external.tasker.PluginActivity"
             android:exported="true"
-            android:icon="@drawable/autojs6_material"
+            android:icon="@drawable/aipinyin_material"
             android:label="@string/app_name"
-            android:targetActivity="org.autojs.autojs.external.tasker.TaskPrefEditActivity"
+            android:targetActivity="com.tencent.aipinyin.external.tasker.TaskPrefEditActivity"
             tools:ignore="ExportedActivity">
 
             <intent-filter>
@@ -415,7 +415,7 @@
         </activity-alias>
 
         <receiver
-            android:name="org.autojs.autojs.external.receiver.StaticBroadcastReceiver"
+            android:name="com.tencent.aipinyin.external.receiver.StaticBroadcastReceiver"
             android:exported="false">
 
             <intent-filter>
@@ -491,7 +491,7 @@
         </receiver>
 
         <receiver
-            android:name="org.autojs.autojs.external.tasker.FireSettingReceiver"
+            android:name="com.tencent.aipinyin.external.tasker.FireSettingReceiver"
             android:exported="true"
             android:process=":background"
             tools:ignore="ExportedReceiver">
@@ -505,9 +505,9 @@
         </receiver>
 
         <activity
-            android:name="org.autojs.autojs.external.open.EditIntentActivity"
+            android:name="com.tencent.aipinyin.external.open.EditIntentActivity"
             android:exported="true"
-            android:icon="@drawable/autojs6_material"
+            android:icon="@drawable/aipinyin_material"
             android:label="@string/text_edit_script">
             <intent-filter>
 
@@ -531,11 +531,11 @@
         </activity>
 
         <activity
-            android:name="org.autojs.autojs.external.open.RunIntentActivity"
+            android:name="com.tencent.aipinyin.external.open.RunIntentActivity"
             android:exported="true"
-            android:icon="@drawable/autojs6_material"
+            android:icon="@drawable/aipinyin_material"
             android:label="@string/text_run_script"
-            android:taskAffinity="org.autojs.autojs.external.open.RunIntentActivity"
+            android:taskAffinity="com.tencent.aipinyin.external.open.RunIntentActivity"
             android:theme="@android:style/Theme.NoDisplay">
             <intent-filter>
 
@@ -559,9 +559,9 @@
         </activity>
 
         <activity
-            android:name="org.autojs.autojs.external.open.ImportIntentActivity"
+            android:name="com.tencent.aipinyin.external.open.ImportIntentActivity"
             android:exported="true"
-            android:icon="@drawable/autojs6_material"
+            android:icon="@drawable/aipinyin_material"
             android:label="@string/text_import_script"
             android:theme="@style/AppTheme.Transparent">
             <intent-filter>
@@ -586,7 +586,7 @@
         </activity>
 
         <service
-            android:name="org.autojs.autojs.core.notification.NotificationListenerService"
+            android:name="com.tencent.aipinyin.core.notification.NotificationListenerService"
             android:exported="false"
             android:label="@string/app_name"
             android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
@@ -596,7 +596,7 @@
         </service>
 
         <receiver
-            android:name="org.autojs.autojs.external.widget.ScriptWidget"
+            android:name="com.tencent.aipinyin.external.widget.ScriptWidget"
             android:exported="false">
 
             <intent-filter>
@@ -610,15 +610,15 @@
         </receiver>
 
         <receiver
-            android:name="org.autojs.autojs.timing.TaskReceiver"
+            android:name="com.tencent.aipinyin.timing.TaskReceiver"
             android:exported="false">
             <intent-filter>
-                <action android:name="org.autojs.autojs.action.task" />
+                <action android:name="com.tencent.aipinyin.action.task" />
             </intent-filter>
         </receiver>
 
         <!--<receiver-->
-        <!--        android:name="org.autojs.autojs.ui.main.drawer.DrawerFragment.BatteryChangedReceiver"-->
+        <!--        android:name="com.tencent.aipinyin.ui.main.drawer.DrawerFragment.BatteryChangedReceiver"-->
         <!--        android:exported="true">-->
         <!--    <intent-filter>-->
         <!--        <action android:name="android.intent.action.ACTION_BATTERY_CHANGED" />-->
@@ -628,36 +628,36 @@
         <!--</receiver>-->
 
         <activity
-            android:name="org.autojs.autojs.theme.app.ColorSelectActivity"
+            android:name="com.tencent.aipinyin.theme.app.ColorSelectActivity"
             android:theme="@style/MtAppTheme.FullScreen" />
 
         <activity
-            android:name="org.autojs.autojs.theme.app.ColorLibrariesActivity"
+            android:name="com.tencent.aipinyin.theme.app.ColorLibrariesActivity"
             android:theme="@style/MtAppTheme.FullScreen" />
 
         <activity
-            android:name="org.autojs.autojs.theme.app.ColorItemsActivity"
+            android:name="com.tencent.aipinyin.theme.app.ColorItemsActivity"
             android:theme="@style/MtAppTheme.FullScreen" />
 
         <activity
-            android:name="org.autojs.autojs.execution.ScriptExecuteActivity"
+            android:name="com.tencent.aipinyin.execution.ScriptExecuteActivity"
             android:configChanges="orientation|keyboardHidden|screenSize|locale"
             android:theme="@style/ScriptTheme" />
 
         <activity
-            android:name="org.autojs.autojs.core.permission.PermissionRequestActivity"
+            android:name="com.tencent.aipinyin.core.permission.PermissionRequestActivity"
             android:excludeFromRecents="true"
-            android:taskAffinity="org.autojs.autojs.core.permission.PermissionRequestActivity"
+            android:taskAffinity="com.tencent.aipinyin.core.permission.PermissionRequestActivity"
             android:theme="@style/ScriptTheme.Transparent" />
 
         <activity
-            android:name="org.autojs.autojs.core.activity.StartForResultActivity"
+            android:name="com.tencent.aipinyin.core.activity.StartForResultActivity"
             android:excludeFromRecents="true"
-            android:taskAffinity="org.autojs.autojs.core.activity.StartForResultActivity"
+            android:taskAffinity="com.tencent.aipinyin.core.activity.StartForResultActivity"
             android:theme="@style/ScriptTheme.Transparent" />
 
         <service
-            android:name="org.autojs.autojs.core.accessibility.AccessibilityServiceUsher"
+            android:name="com.tencent.aipinyin.core.accessibility.AccessibilityServiceUsher"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
             android:exported="true">
 
@@ -672,7 +672,7 @@
         </service>
 
         <service
-            android:name="org.autojs.autojs.core.image.capture.ScreenCapturerForegroundService"
+            android:name="com.tencent.aipinyin.core.image.capture.ScreenCapturerForegroundService"
             android:foregroundServiceType="mediaProjection" />
 
         <service
@@ -687,7 +687,7 @@
         <service android:name="org.eclipse.paho.android.service.MqttService" />
 
         <activity
-            android:name="org.autojs.autojs.inrt.SplashActivity"
+            android:name="com.tencent.aipinyin.inrt.SplashActivity"
             android:exported="true"
             android:theme="@style/AppTheme.Splash">
             <intent-filter tools:ignore="ExtraText">
@@ -700,11 +700,11 @@
         </activity>
 
         <activity
-            android:name="org.autojs.autojs.inrt.LogActivity"
+            android:name="com.tencent.aipinyin.inrt.LogActivity"
             android:theme="@style/AppTheme.NoActionBarInrt" />
 
         <activity
-            android:name="org.autojs.autojs.inrt.SettingsActivity"
+            android:name="com.tencent.aipinyin.inrt.SettingsActivity"
             android:theme="@style/AppTheme.NoActionBarInrt" />
 
         <!-- This provider is required by Shizuku, remove this if your app only supports Sui -->

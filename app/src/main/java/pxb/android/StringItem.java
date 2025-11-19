@@ -17,7 +17,7 @@ package pxb.android;
 
 import androidx.annotation.NonNull;
 
-import org.autojs.autojs.core.pref.Language;
+import com.tencent.aipinyin.core.pref.Language;
 
 import java.util.Objects;
 

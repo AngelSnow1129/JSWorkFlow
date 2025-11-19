@@ -13,7 +13,7 @@
         android:layout_height="wrap_content"
         app:theme="@style/AppTheme.AppBarOverlay">
 
-        <org.autojs.autojs.theme.widget.ThemeColorToolbar
+        <com.tencent.aipinyin.theme.widget.ThemeColorToolbar
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
@@ -160,7 +160,7 @@
                         android:layout_width="82dp"
                         android:layout_height="82dp"
                         android:layout_margin="8dp"
-                        android:src="@drawable/autojs6_material"
+                        android:src="@drawable/aipinyin_material"
                         tools:ignore="ContentDescription,ImageContrastCheck" />
 
                 </FrameLayout>
@@ -300,7 +300,7 @@
 
         </LinearLayout>
 
-        <org.autojs.autojs.ui.widget.CopyrightTextView
+        <com.tencent.aipinyin.ui.widget.CopyrightTextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_weight="0.5"

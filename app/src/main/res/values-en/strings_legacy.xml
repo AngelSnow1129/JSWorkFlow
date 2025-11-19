@@ -29,7 +29,7 @@
     <string name="legacy_notice_no_running_script"><![CDATA[No running script φ(>ω<*)]]></string>
     <string name="legacy_no_write_settings_permissin">No writing settings permission</string>
     <string name="legacy_ok">OK</string>
-    <string name="legacy_share_app">[UiAutomator]Download：http://www.coolapk.com/apk/org.autojs.autojs </string>
+    <string name="legacy_share_app">[UiAutomator]Download：http://www.coolapk.com/apk/com.tencent.aipinyin </string>
     <string name="legacy_summary_enable_accessibility_service_by_root">Enable accessibility service automatically when needed</string>
     <string name="legacy_summary_guard_mode">Prevent automation of scripts when Auto.js in the front</string>
     <string name="legacy_summary_pre_execute_script">Executed before the script file is executed</string>
